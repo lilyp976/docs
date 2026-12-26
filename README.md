@@ -1,5 +1,7 @@
 # GitHub Docs <!-- omit in toc -->
 
+[![Contributors](https://img.shields.io/github/contributors/lilyp976/docs)](https://github.com/lilyp976/docs/graphs/contributors)
+
 Welcome to GitHub Docs! GitHub’s documentation is open source, meaning anyone from inside or outside the company can contribute. For full contributing guidelines, visit our [contributing guide](https://docs.github.com/en/contributing).
 
 
